@@ -1,0 +1,12 @@
+// Публичный API сущности «Источник знаний»
+export type { Source, SourceInput, TemporalStatus, TemporalReason, TemporalAssessment, TemporalPolicy, AssessedSource, StatusCounts, ReasonCode } from './model/types'
+export { SOURCE_CATEGORIES } from './model/categories'
+export { verifyTemporal, assessSources, countStatuses, findReplacement, isExcluded, DEFAULT_POLICY } from './lib/temporal'
+export { STATUS_META, STATUS_ORDER } from './lib/statusMeta'
+export { formatVersion } from './lib/formatVersion'
+export { formatReviewDue, compareByReviewDue } from './lib/reviewDue'
+export { useAssessedSources } from './lib/useAssessedSources'
+export { sourceApi, useGetSourcesQuery, useGetSourceQuery } from './api/sourceApi'
+export type { SourceListResponse } from './api/sourceApi'
+export { StatusBadge } from './ui/StatusBadge'
+export { ReasonList } from './ui/ReasonList'
